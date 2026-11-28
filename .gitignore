@@ -1,0 +1,11 @@
+# JMeter execution artifacts
+*.log
+*.jtl
+results/
+reports/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
